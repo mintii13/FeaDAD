@@ -1,0 +1,25 @@
+*/__pycache__/*
+*pyc
+.vscode/
+
+experiments/*
+
+.venv/*
+
+*.png
+*.JPG
+.history
+# PyTorch
+*.pth
+*.pth.tar
+
+# Training outputs
+checkpoints/
+log/
+logs/
+result_*/
+vis_*/
+runs/
+wandb/
+
+ader_env/
